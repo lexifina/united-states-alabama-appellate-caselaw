@@ -1,6 +1,6 @@
 # US case law: The intermediate appellate courts of Alabama
 
-Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the intermediate appellate courts of Alabama, United States, which global-law reads at `united-states/alabama-appellate/caselaw/`.
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the intermediate appellate courts of Alabama, United States, which global-law reads at `united-states/alabama/appellate/caselaw/`.
 
 Every published opinion of the intermediate appellate courts of Alabama in the Caselaw Access Project, as a git history: one file per decision, one commit
 per decision, dated the day it was decided. 58,955 decisions from 1911-01-01 to the end of the source (So.2d, Ala. App., So.3d, So.).
